@@ -24,8 +24,8 @@
 |`longitude`|float|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
-*`parent_id` references `areas`
-*index on `parent_id`
+* `parent_id` references `areas`
+* index on `parent_id`
 
 ## `area_comment`
 |Column Name|Data Type|Details|
