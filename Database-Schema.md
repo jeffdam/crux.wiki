@@ -74,20 +74,3 @@
 |`updated_at`|datetime|not null|
 * `author_id` references `users`
 * index on `author_id`
-
-## `ticks`
-|Column Name|Data Type|Details|
-|---|:-:|---|
-|`id`|integer|not null, primary key|
-|`author_id`|integer|not null, indexed|
-|`route_id`|integer|not null, indexed|
-|`date`|date|not null|
-|`style`|string||
-|`pitches`|integer||
-|`notes`| text ||
-|`created_at`|datetime|not null|
-|`updated_at`|datetime|not null|
-* `author_id` references `users`
-* `route_id` references `routes`
-* index on `author_id`
-* index on `route_id`
