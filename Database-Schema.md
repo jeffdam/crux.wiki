@@ -44,6 +44,7 @@
 |`id`|integer|not null, primary key|
 |`name`|string|not null|
 |`first_ascensionist_id`|integer||
+|`author_id`|integer|not null, indexed|
 |`length`|integer|not null|
 |`pitches`|integer|not null|
 |`route_type`|string|not null, indexed|
@@ -60,6 +61,8 @@
 * `area_id` references `areas`
 * index on `area_id`
 * index on `route_type`
+* `author_id` references `users`
+* index on `author_id`
 
 ## `route_comment`
 |Column Name|Data Type|Details|
