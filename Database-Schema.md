@@ -1,4 +1,4 @@
-## users
+## `users`
 |Column Name|Data Type|Details|
 |---|:-:|---|
 |`id`|integer|not null, primary key|
@@ -10,51 +10,50 @@
 |`updated_at`|datetime|not null|
 * index on `username, unique: true`
 * index on `session_token, unique: true`
-## areas
+## `areas`
 |Column Name|Data Type|Details|
 |---|:-:|---|
-|id|integer|not null, primary key|
-|parent_id|integer|indexed|
-|title|string|not null|
-|description|text|not null|
-|getting_there|text|not null|
-|latitude|float|not null|
-|longitude|float|not null|
+|`id`|integer|not null, primary key|
+|`parent_id`|integer|indexed|
+|`title`|string|not null|
+|`description`|text|not null|
+|`getting_there`|text|not null|
+|`latitude`|float|not null|
+|`longitude`|float|not null|
 
-## area_comment
+## `area_comment`
 |Column Name|Data Type|Details|
 |---|:-:|---|
-|id|integer|not null, primary key|
-|author_id|integer|not null, indexed|
-|body|text|not null|
+|`id`|integer|not null, primary key|
+|`author_id`|integer|not null, indexed|
+|`body`|text|not null|
 
-## routes
+## `routes`
 |Column Name|Data Type|Details|
 |---|:-:|---|
-|id|integer|not null, primary key|
-|name|string|not null|
-|first_ascensionist_id|integer||
-|length|integer|not null|
-|pitches|integer|not null|
-|route_type|string|not null, indexed|
-|rating|integer|not null, indexed|
-|safety|string|not null|
-|grade|string|not null, indexed|
-|description|text|not null|
-|getting_there|text|not null|
-|protection|string|not null|
-|area_id|integer|not null, indexed|
+|`id`|integer|not null, primary key|
+|`name`|string|not null|
+|`first_ascensionist_id`|integer||
+|`length`|integer|not null|
+|`pitches`|integer|not null|
+|`route_type`|string|not null, indexed|
+|`safety`|string|not null|
+|`grade`|string|not null, indexed|
+|`description`|text|not null|
+|`getting_there`|text|not null|
+|`protection`|string|not null|
+|`area_id`|integer|not null, indexed|
 
-## route_comment
+## `route_comment`
 |Column Name|Data Type|Details|
 |---|:-:|---|
-|id|integer|not null, primary key|
-|author_id|integer|not null, indexed|
-|body|text|not null, indexed|
+|`id`|integer|not null, primary key|
+|`author_id`|integer|not null, indexed|
+|`body`|text|not null, indexed|
 
-## ticks
+## `ticks`
 |Column Name|Data Type|Details|
 |---|:-:|---|
-|id|integer|not null, primary key|
-|author_id|integer|not null, indexed|
-|route_id|integer|not null, indexed|
+|`id`|integer|not null, primary key|
+|`author_id`|integer|not null, indexed|
+|`route_id`|integer|not null, indexed|
