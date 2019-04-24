@@ -12,47 +12,48 @@
 ## areas
 |Column Name|Data Type|Details|
 |---|:-:|---|
-|id|integer|null:false|
-|parent_id|integer||
-|title|string|null:false
-|description|text|null:false
-|directions|text|null:false
-|latitude|float|null:false
-|longitude|float|null:false
+|id|integer|not null, primary key|
+|parent_id|integer|indexed|
+|title|string|not null|
+|description|text|not null|
+|directions|text|not null|
+|latitude|float|not null|
+|longitude|float|not null|
 
 ## area_comment
 |Column Name|Data Type|Details|
 |---|:-:|---|
-|id|integer|null:false|
-|author_id|integer|null:false|
-|body|text|null:false|
+|id|integer|not null, primary key|
+|author_id|integer|not null, indexed|
+|body|text|not null|
 
 ## routes
 |Column Name|Data Type|Details|
 |---|:-:|---|
-|id|integer|null:false|
-|name|string|null:false|
+|id|integer|not null, primary key|
+|name|string|not null|
 |first_ascensionist_id|integer||
-|length|integer|null:false|
-|pitches|integer|null:false|
-|route_type|string|null:false|
-|rating|integer|null:false|
-|safety|string|null:false|
-|grade|string|null:false|
-|description|text|null:false|
-|getting_there|text|null:false|
-|protextion|string|null:false|
+|length|integer|not null|
+|pitches|integer|not null|
+|route_type|string|not null, indexed|
+|rating|integer|not null, indexed|
+|safety|string|not null|
+|grade|string|not null, indexed|
+|description|text|not null|
+|getting_there|text|not null|
+|protextion|string|not null|
+|area_id|integer|not null, indexed|
 
 RouteComment
 |Column Name|Data Type|Details|
 |---|:-:|---|
-|id|integer|null:false|
-|author_id|integer|null:false|
-|body|text|null:false|
+|id|integer|not null, primary key|
+|author_id|integer|not null, indexed|
+|body|text|not null, indexed|
 
 Ticks (completed routes)
 |Column Name|Data Type|Details|
 |---|:-:|---|
-|id|integer|null:false|
-|author_id|integer|null:false|
-|route_id|integer|null:false|
+|id|integer|not null, primary key|
+|author_id|integer|not null, indexed|
+|route_id|integer|not null, indexed|
