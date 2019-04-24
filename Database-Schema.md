@@ -22,6 +22,8 @@
 |`getting_there`|text|not null|
 |`latitude`|float|not null|
 |`longitude`|float|not null|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
 *`parent_id` references `areas`
 *index on `parent_id`
 
@@ -31,6 +33,8 @@
 |`id`|integer|not null, primary key|
 |`author_id`|integer|not null, indexed|
 |`body`|text|not null|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
 * `author_id` references `users`
 * index on `author_id`
 
@@ -49,6 +53,8 @@
 |`getting_there`|text|not null|
 |`protection`|string|not null|
 |`area_id`|integer|not null, indexed|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
 * `first_ascensionist_id` references `users`
 * index on `first_ascensionist_id`
 * `area_id` references `areas`
@@ -61,6 +67,8 @@
 |`id`|integer|not null, primary key|
 |`author_id`|integer|not null, indexed|
 |`body`|text|not null, indexed|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
 * `author_id` references `users`
 * index on `author_id`
 
@@ -70,6 +78,8 @@
 |`id`|integer|not null, primary key|
 |`author_id`|integer|not null, indexed|
 |`route_id`|integer|not null, indexed|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
 * `author_id` references `users`
 * `route_id` references `routes`
 * index on `author_id`
