@@ -1,5 +1,3 @@
-MVP List
-
 ***
 
 Crux, a Mountain Project clone, is a web app that allows users to find rock climbing routes, photos, and guides throughout the world. It also includes a forum for climbers to ask questions, seek advice, and have discussions. 
