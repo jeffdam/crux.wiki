@@ -35,24 +35,24 @@
 |first_ascensionist_id|integer||
 |length|integer|null:false|
 |pitches|integer|null:false|
-|route_type|string|null:false, inclusion {[Boulder,Sport, Trad]}
-|Rating, null:false|
-|Safety, null:false|
-|Grade, null:false|
-|Description, null:false|
-|Location(getting there), null:false|
-|Protection, null:false|
+|route_type|string|null:false|
+|rating|integer|null:false|
+|safety|string|null:false|
+|grade|string|null:false|
+|description|text|null:false|
+|getting_there|text|null:false|
+|protextion|string|null:false|
 
 RouteComment
 |Column Name|Data Type|Details|
 |---|:-:|---|
 |id|integer|null:false|
-author_id, null:false
-Body, null:false
+|author_id|integer|null:false|
+|body|text|null:false|
 
 Ticks (completed routes)
 |Column Name|Data Type|Details|
 |---|:-:|---|
 |id|integer|null:false|
-User_id, null:false
-Route_id, null:false
+|author_id|integer|null:false|
+|route_id|integer|null:false|
