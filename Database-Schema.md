@@ -46,7 +46,7 @@
 |`first_ascensionist_id`|integer||
 |`author_id`|integer|not null, indexed|
 |`length`|integer|not null|
-|`pitches`|integer|not null|
+|`pitches`|integer||
 |`route_type`|string|not null, indexed|
 |`safety`|string|not null|
 |`grade`|string|not null, indexed|
