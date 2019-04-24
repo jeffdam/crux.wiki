@@ -50,6 +50,8 @@
 |`area_id`|integer|not null, indexed|
 * `first_ascensionist_id` references `users`
 * index on `first_ascensionist_id`
+* `area_id` references `areas`
+* index on `area_id`
 * index on `route_type`
 
 ## `route_comment`
