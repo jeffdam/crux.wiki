@@ -44,14 +44,14 @@
 |protextion|string|not null|
 |area_id|integer|not null, indexed|
 
-## RouteComment
+## route_comment
 |Column Name|Data Type|Details|
 |---|:-:|---|
 |id|integer|not null, primary key|
 |author_id|integer|not null, indexed|
 |body|text|not null, indexed|
 
-## Ticks (completed routes)
+## ticks
 |Column Name|Data Type|Details|
 |---|:-:|---|
 |id|integer|not null, primary key|
