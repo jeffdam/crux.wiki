@@ -10,6 +10,7 @@
 |`updated_at`|datetime|not null|
 * index on `username, unique: true`
 * index on `session_token, unique: true`
+
 ## `areas`
 |Column Name|Data Type|Details|
 |---|:-:|---|
@@ -20,6 +21,8 @@
 |`getting_there`|text|not null|
 |`latitude`|float|not null|
 |`longitude`|float|not null|
+*`parent_id` references `areas`
+*index on `parent_id`
 
 ## `area_comment`
 |Column Name|Data Type|Details|
@@ -27,6 +30,8 @@
 |`id`|integer|not null, primary key|
 |`author_id`|integer|not null, indexed|
 |`body`|text|not null|
+* `author_id` references `users`
+* index on `author_id`
 
 ## `routes`
 |Column Name|Data Type|Details|
@@ -43,6 +48,9 @@
 |`getting_there`|text|not null|
 |`protection`|string|not null|
 |`area_id`|integer|not null, indexed|
+* `first_ascensionist_id` references `users`
+* index on `first_ascensionist_id`
+* index on `route_type`
 
 ## `route_comment`
 |Column Name|Data Type|Details|
@@ -50,6 +58,8 @@
 |`id`|integer|not null, primary key|
 |`author_id`|integer|not null, indexed|
 |`body`|text|not null, indexed|
+* `author_id` references `users`
+* index on `author_id`
 
 ## `ticks`
 |Column Name|Data Type|Details|
@@ -57,3 +67,7 @@
 |`id`|integer|not null, primary key|
 |`author_id`|integer|not null, indexed|
 |`route_id`|integer|not null, indexed|
+* `author_id` references `users`
+* `route_id` references `routes`
+* index on `author_id`
+* index on `route_id`
