@@ -6,9 +6,10 @@ Crux, a Mountain Project clone, is a web app that allows users to find rock clim
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (e.g. creating routes, commenting, uploading photos)
 ## 3. Climbing Areas and Routes 
-* Logged in users can create areas and routes
 * Users can search for areas and routes
 * Users can view a list of areas and routes
+* Logged in users can create areas and routes
+* Logged in users can mark a route as complete
 ## 4. Comment 
 * Logged in users can comment on climbing areas and routes
 ## 5. Photos
