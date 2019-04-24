@@ -16,7 +16,7 @@
 |parent_id|integer|indexed|
 |title|string|not null|
 |description|text|not null|
-|directions|text|not null|
+|getting_there|text|not null|
 |latitude|float|not null|
 |longitude|float|not null|
 
@@ -41,7 +41,7 @@
 |grade|string|not null, indexed|
 |description|text|not null|
 |getting_there|text|not null|
-|protextion|string|not null|
+|protection|string|not null|
 |area_id|integer|not null, indexed|
 
 ## route_comment
