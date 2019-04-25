@@ -1,5 +1,5 @@
 ## `users`
-|**Column Name**|**Data Type**|Details|
+|Column Name|Data Type|Details|
 |---|:-:|---|
 |`id`|integer|not null, primary key|
 |`username`|string|not null, indexed, unique|
@@ -13,7 +13,7 @@
 * index on `session_token, unique: true`
 
 ## `areas`
-**|Column Name|Data Type|Details|**
+|Column Name|Data Type|Details|
 |---|:-:|---|
 |`id`|integer|not null, primary key|
 |`parent_id`|integer|indexed, foreign key|
@@ -28,7 +28,7 @@
 * index on `parent_id`
 
 ## `area_comment`
-**|Column Name|Data Type|Details|**
+|Column Name|Data Type|Details|
 |---|:-:|---|
 |`id`|integer|not null, primary key|
 |`author_id`|integer|not null, indexed, foreign key|
@@ -39,7 +39,7 @@
 * index on `author_id`
 
 ## `routes`
-**|Column Name|Data Type|Details|**
+|Column Name|Data Type|Details|
 |---|:-:|---|
 |`id`|integer|not null, primary key|
 |`name`|string|not null|
@@ -65,7 +65,7 @@
 * index on `route_type`
 
 ## `route_comment`
-**|Column Name|Data Type|Details|**
+|Column Name|Data Type|Details|
 |---|:-:|---|
 |`id`|integer|not null, primary key|
 |`author_id`|integer|not null, indexed, foreign key|
