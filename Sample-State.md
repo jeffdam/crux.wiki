@@ -43,7 +43,7 @@
       id: 106,
       area_id: 105734045,
       author_id: 254,
-      body: "Cool climb!",
+      body: "Beautiful area!",
       created_at: "2019-04-04 16:31:57.714047"
     }
   },
