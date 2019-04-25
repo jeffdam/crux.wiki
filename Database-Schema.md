@@ -6,7 +6,6 @@
 |`email`|string|not null, indexed, unique|
 |`password_digest`|string|not null|
 |`session_token`|string|not null, indexed, unique|
-|`image_url`|string||
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 * index on `username, unique: true`
@@ -51,7 +50,6 @@
 |`id`|integer|not null, primary key|
 |`area_id`|integer|not null, indexed, foreign key|
 |`author_id`|integer|not null, indexed, foreign key|
-|`image_url`|string|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 * `area_id` references `areas`
@@ -104,7 +102,6 @@
 |`id`|integer|not null, primary key|
 |`route_id`|integer|not null, indexed, foreign key|
 |`author_id`|integer|not null, indexed, foreign key|
-|`image_url`|string|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 * `route_id` references `route`
