@@ -16,7 +16,7 @@
 |Column Name|Data Type|Details|
 |---|:-:|---|
 |`id`|integer|not null, primary key|
-|`parent_id`|integer|indexed|
+|`parent_id`|integer|indexed, foreign key|
 |`title`|string|not null|
 |`description`|text|not null|
 |`getting_there`|text|not null|
@@ -31,7 +31,7 @@
 |Column Name|Data Type|Details|
 |---|:-:|---|
 |`id`|integer|not null, primary key|
-|`author_id`|integer|not null, indexed|
+|`author_id`|integer|not null, indexed, foreign key|
 |`body`|text|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
@@ -43,8 +43,8 @@
 |---|:-:|---|
 |`id`|integer|not null, primary key|
 |`name`|string|not null|
-|`first_ascensionist_id`|integer||
-|`author_id`|integer|not null, indexed|
+|`first_ascensionist_id`|integer|foreign key|
+|`author_id`|integer|not null, indexed, foreign key|
 |`length`|integer|not null|
 |`pitches`|integer||
 |`route_type`|string|not null, indexed|
@@ -53,22 +53,22 @@
 |`description`|text|not null|
 |`getting_there`|text|not null|
 |`protection`|string|not null|
-|`area_id`|integer|not null, indexed|
+|`area_id`|integer|not null, indexed, foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 * `first_ascensionist_id` references `users`
 * index on `first_ascensionist_id`
 * `area_id` references `areas`
 * index on `area_id`
-* index on `route_type`
 * `author_id` references `users`
 * index on `author_id`
+* index on `route_type`
 
 ## `route_comment`
 |Column Name|Data Type|Details|
 |---|:-:|---|
 |`id`|integer|not null, primary key|
-|`author_id`|integer|not null, indexed|
+|`author_id`|integer|not null, indexed, foreign key|
 |`body`|text|not null, indexed|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
