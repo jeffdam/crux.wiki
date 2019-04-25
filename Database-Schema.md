@@ -41,6 +41,20 @@
 * `author_id` references `users`
 * index on `author_id`
 
+## `area_photos`
+|Column Name|Data Type|Details|
+|---|:-:|---|
+|`id`|integer|not null, primary key|
+|`area_id`|integer|not null, indexed, foreign key|
+|`author_id`|integer|not null, indexed, foreign key|
+|`image_url`|string|not null|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
+* `area_id` references `areas`
+* index on `area_id`
+* `author_id` references `users`
+* index on `author_id`
+
 ## `routes`
 |Column Name|Data Type|Details|
 |---|:-:|---|
@@ -71,9 +85,26 @@
 |Column Name|Data Type|Details|
 |---|:-:|---|
 |`id`|integer|not null, primary key|
+|`route_id`|integer|not null, indexed, foreign key|
 |`author_id`|integer|not null, indexed, foreign key|
 |`body`|text|not null, indexed|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
+* `author_id` references `users`
+* index on `author_id`
+* `route_id` references `route`
+* index on `route_id`
+
+## `route_photos`
+|Column Name|Data Type|Details|
+|---|:-:|---|
+|`id`|integer|not null, primary key|
+|`route_id`|integer|not null, indexed, foreign key|
+|`author_id`|integer|not null, indexed, foreign key|
+|`image_url`|string|not null|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
+* `route_id` references `route`
+* index on `route_id`
 * `author_id` references `users`
 * index on `author_id`
