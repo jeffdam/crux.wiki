@@ -1,4 +1,4 @@
-{
+`{
   users: {
     
   },
@@ -22,4 +22,4 @@
   },
   session: {currentUserId: 25}  
   
-}
+}`
