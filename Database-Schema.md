@@ -17,6 +17,7 @@
 |---|:-:|---|
 |`id`|integer|not null, primary key|
 |`parent_id`|integer|indexed, foreign key|
+|`author_id`|integer|indexed, foreign key|
 |`name`|string|not null|
 |`description`|text|not null|
 |`getting_there`|text|not null|
@@ -26,6 +27,8 @@
 |`updated_at`|datetime|not null|
 * `parent_id` references `areas`
 * index on `parent_id`
+* `author_id` references `users`
+* index on `author_id`
 
 ## `area_comment`
 |Column Name|Data Type|Details|
