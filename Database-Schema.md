@@ -30,7 +30,7 @@
 * `author_id` references `users`
 * index on `author_id`
 
-## `area_comment`
+## `area_comments`
 |Column Name|Data Type|Details|
 |---|:-:|---|
 |`id`|integer|not null, primary key|
@@ -67,7 +67,7 @@
 * index on `author_id`
 * index on `route_type`
 
-## `route_comment`
+## `route_comments`
 |Column Name|Data Type|Details|
 |---|:-:|---|
 |`id`|integer|not null, primary key|
