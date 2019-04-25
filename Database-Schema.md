@@ -17,7 +17,7 @@
 |---|:-:|---|
 |`id`|integer|not null, primary key|
 |`parent_id`|integer|indexed, foreign key|
-|`title`|string|not null|
+|`name`|string|not null|
 |`description`|text|not null|
 |`getting_there`|text|not null|
 |`latitude`|float|not null|
