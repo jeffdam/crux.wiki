@@ -64,7 +64,8 @@
 |---|:-:|---|
 |`id`|integer|not null, primary key|
 |`name`|string|not null|
-|`first_ascensionist_id`|integer|foreign key|
+|`first_ascensionist`|string||
+|`first_ascent_date`|date||
 |`author_id`|integer|not null, indexed, foreign key|
 |`length`|integer|not null|
 |`pitches`|integer||
@@ -77,8 +78,6 @@
 |`area_id`|integer|not null, indexed, foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
-* `first_ascensionist_id` references `users`
-* index on `first_ascensionist_id`
 * `area_id` references `areas`
 * index on `area_id`
 * `author_id` references `users`
