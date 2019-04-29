@@ -1,18 +1,18 @@
 Frontend Routes
 The components are organized as follows:
 * Root
- * App
-  * NavBar
-  * (main component goes here)
-  * Footer
+  * App
+    * NavBar
+    * (main component goes here)
+    * Footer
 
 The following routes, defined in App, will render components between NavBar and Footer.
 * /
   * home
-*/login
- * SessionForm
+* /login
+  * SessionForm
 * /signup
- * SessionForm
+  * SessionForm
 * /area/:areaId
 * /route/:routeId
 * /user/:userId
