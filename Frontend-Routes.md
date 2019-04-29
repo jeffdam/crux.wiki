@@ -15,4 +15,4 @@ The following routes, defined in App, will render components between NavBar and 
   * `SessionForm`
 * `/area/:areaId`
 * `/route/:routeId`
-* /user/:userId
+* `/user/:userId`
