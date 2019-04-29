@@ -13,6 +13,19 @@ The following routes, defined in App, will render components between NavBar and 
   * `SessionForm`
 * `/signup`
   * `SessionForm`
+* `/area/new`
+  * `AreaForm`
 * `/area/:areaId`
-* `/route/:routeId`
+  * `AreaShow`
+* `/area/:areaId/edit`
+  * `AreaForm`
+* `/route/new`
+  * `RouteForm`
+* `/route/:areaId`
+  * `RouteShow`
+* `/route/:areaId/edit`
+  * `RouteForm`
 * `/user/:userId`
+  * `ProfileComponent`
+  * `RouteIndex`
+   * `RouteIndexItem`
