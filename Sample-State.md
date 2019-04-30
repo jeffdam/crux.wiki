@@ -76,7 +76,7 @@
       id: 8893,
       name: "Dawn Wall Free",
       firstAscensionist: "Tommy Caldwell and Kevin Jorgeson",
-      firstAscent_date: "2015-01-14",
+      firstAscentDate: "2015-01-14",
       authorId: 312,
       length: 3000,
       pitches: 32,
