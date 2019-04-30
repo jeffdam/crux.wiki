@@ -8,16 +8,16 @@
 ### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
-### `area`
-* `GET /api/area` - returns relevant areas (filtered by data/params)
-* `GET /api/area/:id` - returns area
-* `POST /api/area` - creates an area
-* `PATCH /api/area/:id` - edit an area
-* `DELETE /api/area/:id` - remove an area
-### `route`
-* `GET /api/route` - returns relevant routes (filtered by data/params)
-* `GET /api/route/:id` - returns route
-* `POST /api/route` - creates a route
-* `PATCH /api/route/:id` - edit a route
-* `DELETE /api/route/:id` - remove a route
+### `areas`
+* `GET /api/areas` - returns relevant areas (filtered by data/params)
+* `GET /api/areas/:id` - returns area
+* `POST /api/areas` - creates an area
+* `PATCH /api/areas/:id` - edit an area
+* `DELETE /api/areas/:id` - remove an area
+### `routes`
+* `GET /api/routes` - returns relevant routes (filtered by data/params)
+* `GET /api/routes/:id` - returns route
+* `POST /api/routes` - creates a route
+* `PATCH /api/routes/:id` - edit a route
+* `DELETE /api/routes/:id` - remove a route
 
