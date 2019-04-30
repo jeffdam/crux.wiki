@@ -6,6 +6,11 @@
 |`email`|string|not null, indexed, unique|
 |`password_digest`|string|not null|
 |`session_token`|string|not null, indexed, unique|
+|`first_name`|string||
+|`last_name`|string||
+|`favorite_routes`|string||
+|`other_interests`|string||
+|`more_info`|string||
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 * index on `username, unique: true`
