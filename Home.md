@@ -1,5 +1,7 @@
 Welcome to the crux wiki!
 
+[Live link](https://crux-fsp.herokuapp.com/#/)
+
 ### Crux Design Documents
 * [MVP List](https://github.com/jeffdam/crux/wiki/MVP-List)
 * [Sample State](https://github.com/jeffdam/crux/wiki/Sample-State)
