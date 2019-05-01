@@ -1,6 +1,5 @@
 Welcome to the crux wiki!
 
-[Live link](https://crux-fsp.herokuapp.com/#/)
 <a href="https://crux-fsp.herokuapp.com/#/" target="_blank">Live link!</a>
 
 ### Crux Design Documents
