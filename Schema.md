@@ -11,6 +11,7 @@
 |`favorite_routes`|string||
 |`other_interests`|string||
 |`more_info`|string||
+|`home_city_state`|string||
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 * index on `username, unique: true`
