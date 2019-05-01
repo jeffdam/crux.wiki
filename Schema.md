@@ -23,7 +23,7 @@
 |---|:-:|---|
 |`id`|integer|not null, primary key|
 |`parent_id`|integer|indexed, foreign key|
-|`author_id`|integer|indexed, foreign key|
+|`author_id`|integer|not null, indexed, foreign key|
 |`name`|string|not null|
 |`description`|text|not null|
 |`getting_there`|text|not null|
