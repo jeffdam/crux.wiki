@@ -77,7 +77,7 @@
 |`safety`|string|not null|
 |`grade`|string|not null, indexed|
 |`description`|text|not null|
-|`getting_there`|text|not null|
+|`location`|text|not null|
 |`protection`|string|not null|
 |`area_id`|integer|not null, indexed, foreign key|
 |`created_at`|datetime|not null|
