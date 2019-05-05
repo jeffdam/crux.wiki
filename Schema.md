@@ -72,7 +72,7 @@
 |`first_ascent_date`|date||
 |`author_id`|integer|not null, indexed, foreign key|
 |`length`|integer|not null|
-|`pitches`|integer||
+|`pitches`|integer|not null, indexed|
 |`route_type`|string|not null, indexed|
 |`safety`|string|not null|
 |`grade`|string|not null, indexed|
