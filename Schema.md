@@ -87,6 +87,8 @@
 * `author_id` references `users`
 * index on `author_id`
 * index on `route_type`
+* index on `pitches`
+* index on `grade`
 
 ## `route_comments`
 |Column Name|Data Type|Details|
