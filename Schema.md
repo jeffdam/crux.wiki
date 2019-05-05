@@ -74,7 +74,7 @@
 |`length`|integer|not null|
 |`pitches`|integer||
 |`route_type`|string|not null, indexed|
-|`safety`|string||
+|`safety`|string|not null|
 |`grade`|string|not null, indexed|
 |`description`|text|not null|
 |`getting_there`|text|not null|
